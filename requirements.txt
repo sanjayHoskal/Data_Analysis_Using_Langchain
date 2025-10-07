@@ -1,0 +1,9 @@
+streamlit
+pandas
+matplotlib
+sqlalchemy
+pymysql
+langchain
+langchain-community
+langchain-core
+ollama
